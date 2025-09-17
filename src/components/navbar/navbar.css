@@ -1,0 +1,8 @@
+.navbar-brand{    
+    font-family: 'Lalezar';
+    font-size: 2rem;
+}
+
+a.active{
+    border-bottom: 1px solid black;
+}

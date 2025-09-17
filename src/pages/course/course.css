@@ -1,0 +1,15 @@
+.h_iframe-aparat_embed_frame {
+    position: relative;
+    width: 100%; /* تمام عرض ستون */
+    max-width: 800px; /* محدودیت عرض برای دسکتاپ */
+    margin: 0 auto; /* مرکز قرار دادن */
+  }
+  
+  .h_iframe-aparat_embed_frame iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+  

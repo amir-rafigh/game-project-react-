@@ -1,0 +1,23 @@
+.routes{
+    padding: 1rem;
+    text-align: center;
+
+}
+.btn_container{
+    /* background-color: red; */
+    display: flex;
+    column-gap: 0.5rem;
+    justify-content: center;
+}
+.button{
+    font-family: "lalezar";
+    text-decoration: none;
+    font-size: 1.5rem;
+    border: 5px solid red;
+    padding: 0.5rem;
+    border-radius: 2rem;
+    -webkit-border-radius: 2rem;
+    -moz-border-radius: 2rem;
+    -ms-border-radius: 2rem;
+    -o-border-radius: 2rem;
+}

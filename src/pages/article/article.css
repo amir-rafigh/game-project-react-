@@ -1,0 +1,35 @@
+.carousel-item{
+    position: relative;
+}
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Adjust darkness with alpha */
+    z-index: 1;
+  }
+  .carousel-caption{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    /* transform: translate(-50%, -50%); */
+    color: #fff;
+    z-index: 2; /* Ensure the title is above the overlay */
+
+
+  }
+
+  /* .text{
+    display: flex;
+    justify-content: space-between;
+  } */
+
+
+  /* .advertising_top{
+    background-color: red;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
+  } */
